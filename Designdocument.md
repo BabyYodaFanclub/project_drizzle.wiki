@@ -26,3 +26,6 @@ WICHTIG: Lasse in allem mit mir reden, möchte alleine nichts in Stein meißeln.
 
 ## Rollenverteilung
 - Felix: Gamedesign, Spielweltdesign, Dialoge, Stories, Ideen, Leichte Programmierung, Partikeleffekte, Producing
+
+## Nebenquests
+- Regeln Nummer 1 bis 1000: KEINE STUMPFEN FETCHQUESTS. Wenn es sich um eine fetchquest handeln soll, dann muss sie einen extrem spannenden, witzigen oder interessanten catch haben.
