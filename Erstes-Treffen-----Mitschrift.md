@@ -23,3 +23,8 @@
   - alle halten ihn für bescheuert und glauben ihm nichts
   - bei seinen Sidestories findet man am Ende raus, dass er mit allem recht hatte
   - ein Creepypasta im Game ist eine Parodie von nem echten Creepypasta
+
+# Zweites Trefen
+
+- Dialoge über Sprechblasen in der Szene visualisieren (dadurch auch Denkblasen machbar)
+- Sonst Dialoge recht linear
