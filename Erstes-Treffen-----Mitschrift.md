@@ -18,7 +18,7 @@
 - Es gibt keine Autos, dafür aber ein besonders ausgeklügeltes ÖVNP das in der Stadt zirkuliert
 - Die Stadt ist in mehrere Parts unterteilt, eine obere Stadt, eine untere Stadt und ein Hafenviertel
 
-#Stories
+# Stories
 - ein Typ ist Fan von Conspiricy theorys
   - alle halten ihn für bescheuert und glauben ihm nichts
   - bei seinen Sidestories findet man am Ende raus, dass er mit allem recht hatte
