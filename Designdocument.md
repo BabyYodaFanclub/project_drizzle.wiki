@@ -12,6 +12,9 @@ Durch das Erfüllen dieser Side Stories sammelt der Spieler "Kreativitätsfunken
 
 WICHTIG: Lasse in allem mit mir reden, möchte alleine nichts in Stein meißeln. Alle Fakten über das Spiel sind debattierbar.
 
+Wichtige Eastereggs:
+Ein unwichtiger Nebencharakter __muss__ Mr. Suehiro heißen!
+
 ### Inspirationen
 - Deadly Premonition
 - Shenmue Serie
